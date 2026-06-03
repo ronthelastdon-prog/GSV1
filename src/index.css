@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=League+Gothic:wght@400;700;800&family=Oswald:wght@700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #111111;
+  --color-brand-panel: #181818;
+  --color-brand-border: #2A2A2A;
+  --color-brand-primary: #F2F2F2;
+  --color-brand-secondary: #8A8A8A;
+
+  --font-serif: "Cinzel", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-gothic: "League Gothic", "Oswald", sans-serif;
+}
+
+@utility font-gothic {
+  font-family: var(--font-gothic);
+}
+
+@utility font-cinzel {
+  font-family: var(--font-serif);
+}
+
+@utility font-cinzel-600 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+}
+
+@utility font-cinzel-700 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+}
+
+@utility font-cinzel-800 {
+  font-family: var(--font-serif);
+  font-weight: 800;
+}
+
+@utility font-cinzel-900 {
+  font-family: var(--font-serif);
+  font-weight: 900;
+}
+
+@utility font-inter {
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: #111111;
+  color: #F2F2F2;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom compact scrollbar styled beautifully with #2A2A2A */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A2A2A;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #444444;
+}

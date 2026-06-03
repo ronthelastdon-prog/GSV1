@@ -1,0 +1,6 @@
+{
+  "name": "GODSPEED",
+  "description": "High-performance framework intelligence tracking engine for the H1 Liquidity process",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
